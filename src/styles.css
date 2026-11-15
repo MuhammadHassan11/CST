@@ -19,3 +19,16 @@
 .contact-simple .contact-info h1{font:800 clamp(38px,5vw,56px)/1.16 Manrope,sans-serif;letter-spacing:-.045em;margin:0 0 30px}
 .contact-simple .contact-item{min-height:76px}
 .contact-simple .contact-value-empty{display:block;min-height:20px}
+:root{--brand-green:#a8ddb5;--brand-blue:#9ccde8;--brand-gray:#434a52}
+.brand{color:var(--brand-gray)}
+.brand b{color:var(--brand-gray)}
+.brand small{color:var(--brand-gray)}
+.brand-light b{color:var(--brand-green)}
+.brand-light small{color:var(--brand-blue)}
+.brand-name{display:flex;align-items:center;gap:4px;white-space:nowrap;font-size:12px;letter-spacing:.02em}
+.brand-name b{display:inline;font-size:12px;line-height:1}
+.brand-name b:nth-child(1){color:var(--brand-green)}
+.brand-name b:nth-child(2){color:var(--brand-blue)}
+.brand-name b:nth-child(3){color:var(--brand-gray)}
+.brand-light .brand-mark{background:#f3f5f6;border-radius:6px}
+.brand-light .brand-name b:nth-child(3){color:#8e9499}

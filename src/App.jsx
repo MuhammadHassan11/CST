@@ -12,7 +12,7 @@ const works = [
     title: 'Cranes',
     slug: 'cranes',
     desc: 'Crane and lifting support for demanding site and industrial requirements.',
-    img: 'https://images.unsplash.com/photo-1539269071019-8bc6d57b0205?auto=format&fit=crop&w=1200&q=85',
+    img: 'https://images.pexels.com/photos/29502215/pexels-photo-29502215.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     title: 'Lifters',
@@ -67,6 +67,11 @@ const services = [
     desc: 'Rigging and lifting coordination for heavy loads and site operations.',
     img: 'https://images.unsplash.com/photo-1582489851496-8c23fa583b70?auto=format&fit=crop&w=900&q=85',
   },
+  {
+    title: 'Generator Sales, Purchase & Maintenance',
+    desc: 'Generator sales, purchase and maintenance support for project and site power needs.',
+    img: 'https://images.pexels.com/photos/32713414/pexels-photo-32713414.jpeg?auto=compress&cs=tinysrgb&w=900',
+  },
 ];
 
 function Logo({ light = false }) {
@@ -74,13 +79,28 @@ function Logo({ light = false }) {
     <Link to="/" className={`brand${light ? ' brand-light' : ''}`}>
       <span className="brand-mark">
         <svg viewBox="0 0 52 52" aria-hidden="true">
-          <text x="3" y="35" fill="currentColor" fontFamily="Arial, sans-serif" fontSize="19" fontWeight="800" letterSpacing="-1.5">CTS</text>
-          <path d="M5 45h42" stroke="#e6a23c" strokeWidth="3" strokeLinecap="round" />
+          <g fill="none" stroke="#9ccde8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M26 2v12M14 5h24M26 3l-3 3h6M14 5l-5 9m5-9 5 9m19-9-5 9m5-9 5 9M8 14h12c-.7 2.7-2.7 4-6 4s-5.3-1.3-6-4zm22 0h12c-.7 2.7-2.7 4-6 4s-5.3-1.3-6-4z" />
+          </g>
+          <text x="3" y="35" fontFamily="Arial, sans-serif" fontSize="19" fontWeight="800" letterSpacing="-1.5">
+            <tspan fill="#a8ddb5">C</tspan><tspan fill="#9ccde8">S</tspan><tspan fill="#434a52">T</tspan>
+          </text>
+          <path d="M5 45h42" stroke="#a8ddb5" strokeWidth="3" strokeLinecap="round" />
         </svg>
       </span>
-      <span><b>CITY SERVICE</b><small>TRANSPORT</small></span>
+      <span className="brand-name"><b>CITY</b><b>SERVICE</b><b>TRANSPORT</b></span>
     </Link>
   );
+}
+
+function ScrollToTop() {
+  const { key } = useLocation();
+
+  React.useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [key]);
+
+  return null;
 }
 
 function Header() {
@@ -120,8 +140,8 @@ function Footer() {
         <div>
           <h4>Contact</h4>
           <a href="mailto:cityservicetransport.opr@gmail.com">cityservicetransport.opr@gmail.com</a>
-          <span>Phone:</span>
-          <span>Location:</span>
+          <a href="tel:03218910809">03218910809</a>
+          <span>Karachi · Islamabad</span>
         </div>
       </div>
       <div className="container copyright">© {new Date().getFullYear()} City Service Transport. All rights reserved.</div>
@@ -348,9 +368,10 @@ function Contact() {
     <section className="container contact-layout contact-simple">
         <div className="contact-info">
           <h1>We are ready<br />to hear from you.</h1>
+          <p>Send us your queries by email or phone, and our team will be in touch.</p>
           <div className="contact-item"><small>EMAIL</small><a href="mailto:cityservicetransport.opr@gmail.com">cityservicetransport.opr@gmail.com</a></div>
-          <div className="contact-item"><small>PHONE</small><span className="contact-value-empty" aria-label="Phone number" /></div>
-          <div className="contact-item"><small>LOCATION</small><span className="contact-value-empty" aria-label="Location" /></div>
+          <div className="contact-item"><small>PHONE</small><a href="tel:03218910809">03218910809</a></div>
+          <div className="contact-item"><small>LOCATION</small><span>Karachi · Islamabad</span></div>
         </div>
     </section>
   );
@@ -359,6 +380,7 @@ function Contact() {
 export default function App() {
   return (
     <>
+      <ScrollToTop />
       <Header />
       <main>
         <Routes>
