@@ -371,7 +371,7 @@ function Contact() {
         <p>Send us your queries by email or phone, and our team will be in touch.</p>
         <div className="contact-item"><small>EMAIL</small><a href="mailto:cityservicetransport.opr@gmail.com">cityservicetransport.opr@gmail.com</a></div>
         <div className="contact-item"><small>PHONE</small><a href="tel:03218910809">03218910809</a></div>
-        <div className="contact-item"><small>LOCATION</small><span>Karachi</span></div>
+        <div className="contact-item"><small>LOCATION</small><span>Karachi.</span></div>
       </div>
     </section>
   );
